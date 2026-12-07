@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Eren Soyer
 
-<!--
-**MrSoulll/MrSoulll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Programming Graduate | Management Information Systems Student
 
-Here are some ideas to get you started:
+I am passionate about software development, artificial intelligence and information technology. I enjoy building practical applications, exploring new technologies and continuously improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Currently learning Artificial Intelligence and Machine Learning
+- Interested in Full-Stack and Mobile Development
+- Exploring IT Systems and Technical Support
+- Developing practical, real-world-inspired projects
+
+## Technologies & Tools
+
+**Programming:** Python, Dart, JavaScript, TypeScript, SQL
+
+**Development:** Flutter, React, Next.js, FastAPI
+
+**Artificial Intelligence:** Pandas, NumPy, Matplotlib, Scikit-learn, Gradio
+
+**Tools:** Git, GitHub, VS Code, Google Colab
+
+## Featured Projects
+
+- **MacPredictAI** — AI-powered machine failure prediction and risk analysis system.
+
+## Currently Learning
+
+- Machine Learning
+- Artificial Intelligence
+- Backend Development
+- IT Infrastructure
+
+---
+
+*Always learning, building and improving.*
